@@ -1,0 +1,49 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Great Vibes', cursive;
+    font-size: 18px;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center ;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+}
+.gallery-container{
+    padding: 10px;
+}
+.gallery{
+    display: flex;
+    gap: 10px;
+}
+.photo{
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+.photo:hover{
+    transform: scale(1.05);
+}
+.planet{
+    display: none;
+}
+.planet .details .name{
+    text-align: center;
+    font-weight: bolder;
+}
+.planet .details p{
+max-width: 250px;
+}
+.btns{
+    margin: 30px;
+    position: absolute;
+}
+.btns button{
+    margin: 0 150px 0 150px;
+}
+.active{
+    display: block;
+}
